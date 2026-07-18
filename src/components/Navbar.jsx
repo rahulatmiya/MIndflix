@@ -29,7 +29,7 @@ export default function Navbar() {
             <li key={link}>
               <a
                 href={`/#${link.toLowerCase()}`}
-                className="text-slate-300 hover:text-white text-sm font-medium transition-colors duration-200"
+                className="block py-2 text-slate-300 hover:text-white text-sm font-medium transition-colors duration-200"
               >
                 {link}
               </a>

@@ -83,6 +83,7 @@ export default function Contact() {
                       onChange={handleChange}
                       required
                       placeholder="Your name"
+                      aria-label="Your name"
                       className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-purple-500 transition-colors text-sm"
                     />
                   </div>
@@ -95,6 +96,8 @@ export default function Contact() {
                       onChange={handleChange}
                       required
                       placeholder="you@company.com"
+                      aria-label="Your email address"
+                      autoComplete="email"
                       className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-purple-500 transition-colors text-sm"
                     />
                   </div>
@@ -106,6 +109,7 @@ export default function Contact() {
                     value={form.company}
                     onChange={handleChange}
                     placeholder="Your company name"
+                    aria-label="Your company name"
                     className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-purple-500 transition-colors text-sm"
                   />
                 </div>
@@ -118,6 +122,7 @@ export default function Contact() {
                     required
                     rows={5}
                     placeholder="Tell us about your project..."
+                    aria-label="Your message"
                     className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-purple-500 transition-colors text-sm resize-none"
                   />
                 </div>

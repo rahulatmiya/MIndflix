@@ -17,13 +17,13 @@ export default function Footer() {
               <a
                 key={link}
                 href={`/#${link.toLowerCase()}`}
-                className="hover:text-white transition-colors"
+                className="p-2 hover:text-white transition-colors"
               >
                 {link}
               </a>
             ))}
-            <Link to="/privacy" className="hover:text-white transition-colors">Privacy Policy</Link>
-            <Link to="/terms" className="hover:text-white transition-colors">Terms of Service</Link>
+            <Link to="/privacy" className="p-2 hover:text-white transition-colors">Privacy Policy</Link>
+            <Link to="/terms" className="p-2 hover:text-white transition-colors">Terms of Service</Link>
           </nav>
 
           <p className="text-slate-600 text-sm">

@@ -2,7 +2,7 @@ import { useState, useRef, useEffect } from 'react'
 
 function BotIcon({ className = 'w-5 h-5' }) {
   return (
-    <svg className={className} viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <svg className={className} aria-hidden="true" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
       {/* antenna */}
       <circle cx="16" cy="3.5" r="2" fill="currentColor" opacity="0.9" />
       <rect x="15" y="5" width="2" height="4" rx="1" fill="currentColor" opacity="0.9" />
@@ -83,7 +83,7 @@ export default function Chatbot() {
         className="fixed bottom-6 right-6 z-50 w-14 h-14 gradient-bg rounded-full shadow-xl flex items-center justify-center hover:scale-110 transition-transform"
       >
         {open ? (
-          <svg xmlns="http://www.w3.org/2000/svg" className="w-5 h-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
+          <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" className="w-5 h-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
             <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
           </svg>
         ) : (
