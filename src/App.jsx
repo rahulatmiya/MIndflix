@@ -1,29 +1,24 @@
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
 import Navbar from './components/Navbar'
-import Hero from './components/Hero'
-import Services from './components/Services'
-import About from './components/About'
-import Portfolio from './components/Portfolio'
-import SaasProducts from './components/SaasProducts'
-import Team from './components/Team'
-import Testimonials from './components/Testimonials'
-import Contact from './components/Contact'
 import Footer from './components/Footer'
 import Chatbot from './components/Chatbot'
+import Home from './pages/Home'
+import Privacy from './pages/Privacy'
+import Terms from './pages/Terms'
 
 export default function App() {
   return (
-    <div className="min-h-screen bg-[#0d0d1a]">
-      <Navbar />
-      <Hero />
-      <Services />
-      <About />
-      <Portfolio />
-      <SaasProducts />
-      <Team />
-      <Testimonials />
-      <Contact />
-      <Footer />
-      <Chatbot />
-    </div>
+    <Router>
+      <div className="min-h-screen bg-[#0d0d1a]">
+        <Navbar />
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/privacy" element={<Privacy />} />
+          <Route path="/terms" element={<Terms />} />
+        </Routes>
+        <Footer />
+        <Chatbot />
+      </div>
+    </Router>
   )
 }

@@ -1,16 +1,16 @@
 const team = [
   {
-    name: 'Armaan Yadav',
+    name: 'Ashu Y',
     role: 'CEO & Co-Founder',
     bio: '10+ years in software architecture and product strategy. Ex-Google engineer.',
     initials: 'AY',
     color: 'from-purple-600 to-blue-600',
   },
   {
-    name: 'Sahaj Yadav',
+    name: 'Rudra',
     role: 'CTO & Co-Founder',
     bio: 'Full-stack engineer and cloud architect with expertise in distributed systems.',
-    initials: 'SY',
+    initials: 'R',
     color: 'from-blue-600 to-cyan-600',
   },
   {

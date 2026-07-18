@@ -19,7 +19,7 @@ export default function Navbar() {
       }`}
     >
       <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-        <a href="#hero" className="text-2xl font-bold gradient-text">
+        <a href="/#hero" className="text-2xl font-bold gradient-text">
           Mindflix
         </a>
 
@@ -28,7 +28,7 @@ export default function Navbar() {
           {links.map((link) => (
             <li key={link}>
               <a
-                href={`#${link.toLowerCase()}`}
+                href={`/#${link.toLowerCase()}`}
                 className="text-slate-300 hover:text-white text-sm font-medium transition-colors duration-200"
               >
                 {link}
@@ -37,7 +37,7 @@ export default function Navbar() {
           ))}
           <li>
             <a
-              href="#contact"
+              href="/#contact"
               className="gradient-bg text-white text-sm font-semibold px-5 py-2.5 rounded-full hover:opacity-90 transition-opacity"
             >
               Get in Touch
@@ -63,7 +63,7 @@ export default function Navbar() {
           {links.map((link) => (
             <a
               key={link}
-              href={`#${link.toLowerCase()}`}
+              href={`/#${link.toLowerCase()}`}
               onClick={() => setMenuOpen(false)}
               className="block py-3 text-slate-300 hover:text-white border-b border-white/10 text-sm font-medium"
             >
@@ -71,7 +71,7 @@ export default function Navbar() {
             </a>
           ))}
           <a
-            href="#contact"
+            href="/#contact"
             onClick={() => setMenuOpen(false)}
             className="mt-4 block text-center gradient-bg text-white text-sm font-semibold px-5 py-3 rounded-full"
           >

@@ -4,10 +4,10 @@ import cors from 'cors'
 import Groq from 'groq-sdk'
 import 'dotenv/config'
 
-const SYSTEM_PROMPT = `You are a friendly and knowledgeable assistant for Mindflix Technologies, a software development company with offices in Singapore, Mumbai, and London.
+const SYSTEM_PROMPT = `You are a friendly and knowledgeable assistant for Mindflix Technologies, a software development company with offices in Singapore, Mumbai.
 
 ABOUT MINDFLIX:
-- Global software development company with offices in Singapore, Mumbai, and London
+- Global software development company with offices in Singapore, Mumbai.
 - 5+ years experience, 50+ projects delivered, 30+ happy clients
 - Email: support@mindflix.in | Response time: within 24 hours
 - Currently accepting new clients

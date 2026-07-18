@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom'
+
 export default function Footer() {
   const year = new Date().getFullYear()
 
@@ -14,12 +16,14 @@ export default function Footer() {
             {['Services', 'About', 'Portfolio', 'Products', 'Team', 'Contact'].map((link) => (
               <a
                 key={link}
-                href={`#${link.toLowerCase()}`}
+                href={`/#${link.toLowerCase()}`}
                 className="hover:text-white transition-colors"
               >
                 {link}
               </a>
             ))}
+            <Link to="/privacy" className="hover:text-white transition-colors">Privacy Policy</Link>
+            <Link to="/terms" className="hover:text-white transition-colors">Terms of Service</Link>
           </nav>
 
           <p className="text-slate-600 text-sm">
